@@ -1,1 +1,1 @@
-Testing PR event properly
+Testing PR event properly.
